@@ -18,7 +18,7 @@ My interests include backend engineering, software architecture, applied machine
 
 ## Technical Skills
 
-- **Programming:** Python, C++, SQL
+- **Programming:** Python, C#, SQL
 - **Backend Engineering:** Django, Django REST Framework, ASP.NET Core, Entity Framework Core
 - **Artificial Intelligence:** Machine Learning, Deep Learning, Computer Vision, LLM Integration
 - **Data & Databases:** NumPy, Pandas, PostgreSQL, SQL Server, SQLite
